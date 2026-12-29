@@ -244,6 +244,7 @@
     <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
     <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
     <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
   </svg>
 
@@ -365,6 +366,23 @@
           <div class="project-foot">
             <span class="stack">Python &bull; LLM agents &bull; DeepEval &bull; PostgreSQL &bull; Ollama</span>
             <span class="link muted"><svg class="icon"><use href="#i-lock"/></svg>Team repo (private)</span>
+          </div>
+        </article>
+
+        <article class="card project featured">
+          <div class="project-top">
+            <div class="icon-box sky"><svg class="icon"><use href="#i-leaf"/></svg></div>
+            <span class="badge">Team project &middot; CS 466</span>
+          </div>
+          <h4>From Lab to Field: Plant Disease Classification</h4>
+          <p>Models trained on clean lab photos of leaves reach 98.5% accuracy but only 33.1% on real field photos. We measured this domain shift on 27 classes and tested what closes the gap: stronger augmentation, background randomization and few-shot fine-tuning on field images.</p>
+          <div class="my-part">
+            <b>My part</b>
+            I ran the few-shot fine-tuning experiments (three seeds, McNemar tests) and the Grad-CAM analysis. <span class="highlight">205 labelled field images raised field accuracy from 34.3% to 47.5%, and all 1,948 to 63.1%</span>, at the cost of 7.7 points in the lab. On a lab image, Grad-CAM caught the baseline looking at the background instead of the lesions.
+          </div>
+          <div class="project-foot">
+            <span class="stack">TensorFlow / Keras &bull; Transfer learning &bull; Grad-CAM</span>
+            <a class="link" href="https://github.com/gokce-yildiz-ozu/plant-disease-transfer" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
 
